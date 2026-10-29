@@ -1,0 +1,24 @@
+{
+  "created": "2026-10-29T23:54:40+0300",
+  "home": "com.google.android.tvlauncher/.MainActivity",
+  "host": "192.168.89.22",
+  "list": "/Users/filalex/Documents/git/cleanyourtv/work/batch1.txt",
+  "packages": {
+    "com.google.android.leanbacklauncher": "enabled",
+    "com.google.android.leanbacklauncher.recommendations": "enabled",
+    "com.google.android.tvlauncher": "enabled",
+    "com.google.android.tvrecommendations": "enabled",
+    "com.mitv.tvhome.atv": "enabled",
+    "com.mitv.tvhome.michannel": "enabled",
+    "com.miui.tv.analytics": "enabled",
+    "com.xiaomi.floatingframe": "enabled",
+    "com.xiaomi.statistic": "enabled",
+    "com.xm.webcontent": "enabled"
+  },
+  "settings": {
+    "animator_duration_scale": "1.0",
+    "transition_animation_scale": "1.0",
+    "window_animation_scale": "1.0"
+  },
+  "version": 1
+}

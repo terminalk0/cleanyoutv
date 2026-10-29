@@ -1,0 +1,21 @@
+{
+  "created": "2026-10-29T23:55:25+0300",
+  "home": "com.google.android.tvlauncher/.MainActivity",
+  "host": "192.168.89.22",
+  "list": "/Users/filalex/Documents/git/cleanyourtv/work/batch3.txt",
+  "packages": {
+    "com.android.printspooler": "enabled",
+    "com.google.android.leanbacklauncher": "enabled",
+    "com.google.android.marvin.talkback": "enabled",
+    "com.google.android.tvlauncher": "enabled",
+    "com.mitv.gallery": "enabled",
+    "com.xiaomi.mimusic2": "enabled",
+    "org.chromium.webview_shell": "enabled"
+  },
+  "settings": {
+    "animator_duration_scale": "1.0",
+    "transition_animation_scale": "1.0",
+    "window_animation_scale": "1.0"
+  },
+  "version": 1
+}

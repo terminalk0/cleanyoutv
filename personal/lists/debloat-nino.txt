@@ -1,0 +1,49 @@
+# Xiaomi MiTV-MSSP1 (nino), Android TV 9 (SDK 28), firmware PI.5925 release-keys.
+# Personal list for 192.168.89.22, based on examples/xiaomi-mitv-mssp1/debloat.txt.
+# Everything is DISABLED, not uninstalled. Undo: tools/restore.sh work/debloat-nino.txt
+#
+# Kept at the owner's request: Google Assistant, Chromecast, firmware updates (com.xiaomi.mitv.updateservice),
+# Xiaomi screensaver com.mitv.dream and com.google.android.backdrop (the two screensaver entries from the
+# example list are commented out below).
+# Stock launcher com.google.android.tvlauncher is not listed; build-and-install.sh handles the handover.
+# Live TV (com.mediatek.wwtv.tvcenter) and HDMI/tuner (com.mediatek.tvinput) stay enabled.
+
+# Xiaomi telemetry
+com.miui.tv.analytics
+com.xiaomi.statistic
+
+# PatchWall and Xiaomi content add-ons
+com.mitv.tvhome.atv
+com.mitv.tvhome.michannel
+com.xm.webcontent
+com.xiaomi.floatingframe
+
+# Stock-home recommendation feeds
+com.google.android.tvrecommendations
+com.google.android.leanbacklauncher.recommendations
+
+# Error-report and feedback uploaders
+com.google.android.feedback
+com.google.android.tv.bugreportsender
+
+# Partner auto-installer
+android.autoinstalls.config.xiaomi.amelie
+
+# Screensavers: kept on request (would otherwise dangle the screensaver setting)
+# com.google.android.backdrop
+# com.mitv.dream
+
+# Xiaomi "TV Manager" cleaner
+com.xiaomi.mitv.tvmanager
+
+# Preinstalled Google apps that reinstall freely from Play
+com.google.android.play.games
+com.google.android.videos
+org.chromium.webview_shell
+com.android.printspooler
+
+# Xiaomi media leftovers and accessibility suite
+# (gallery disabled: not used as the photo screensaver on this set)
+com.xiaomi.mimusic2
+com.mitv.gallery
+com.google.android.marvin.talkback

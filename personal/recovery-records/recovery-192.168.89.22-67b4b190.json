@@ -1,0 +1,19 @@
+{
+  "created": "2026-10-30T00:38:52+0300",
+  "home": "com.gathin.tvhome/.MainActivity",
+  "host": "192.168.89.22",
+  "list": "/Users/filalex/Documents/git/cleanyourtv/work/batch4.txt",
+  "packages": {
+    "android.autoinstalls.config.xiaomi.amelie": "enabled",
+    "com.gathin.tvhome": "enabled",
+    "com.google.android.leanbacklauncher": "enabled",
+    "com.google.android.leanbacklauncher.recommendations": "enabled",
+    "com.google.android.tvlauncher": "disabled"
+  },
+  "settings": {
+    "animator_duration_scale": "1.0",
+    "transition_animation_scale": "1.0",
+    "window_animation_scale": "1.0"
+  },
+  "version": 1
+}

@@ -1,0 +1,2 @@
+com.google.android.leanbacklauncher.recommendations
+android.autoinstalls.config.xiaomi.amelie

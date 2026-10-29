@@ -1,0 +1,6 @@
+com.google.android.feedback
+com.google.android.tv.bugreportsender
+android.autoinstalls.config.xiaomi.amelie
+com.xiaomi.mitv.tvmanager
+com.google.android.play.games
+com.google.android.videos
