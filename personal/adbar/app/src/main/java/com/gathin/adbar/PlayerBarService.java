@@ -196,7 +196,8 @@ public final class PlayerBarService extends AccessibilityService {
         if (show) {
             if (bar == null) {
                 bar = new View(this);
-                bar.setBackground(new ColorDrawable(Color.BLACK));
+                // ~90% opaque (10% transparent) to soften the ad without hiding it completely.
+                bar.setBackground(new ColorDrawable(Color.argb(230, 0, 0, 0)));
                 lp = new WindowManager.LayoutParams(
                         WindowManager.LayoutParams.MATCH_PARENT,
                         height,
@@ -206,7 +207,7 @@ public final class PlayerBarService extends AccessibilityService {
                                 | WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL
                                 | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS
                                 | WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,
-                        PixelFormat.OPAQUE);
+                        PixelFormat.TRANSLUCENT);
                 lp.gravity = Gravity.BOTTOM | Gravity.LEFT;
                 lp.setTitle("adbar");
                 try {
