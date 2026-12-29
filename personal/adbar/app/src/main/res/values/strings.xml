@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Полоса рекламы</string>
+    <string name="accessibility_desc">Показывает чёрную полосу внизу экрана только в плеере Кинопоиска, чтобы скрыть постоянный рекламный баннер.</string>
+</resources>
